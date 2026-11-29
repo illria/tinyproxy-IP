@@ -1,13 +1,13 @@
 # tinyproxy-IP 解析探测报告
 
-- **UTC 时间**: 2026-11-28T08:32:36Z
-- **Run ID**: 46126295273
+- **UTC 时间**: 2026-11-29T08:03:32Z
+- **Run ID**: 46240767954
 - **域名**: `pull.free.video.10010.com`
-- **解析到 IP 数**: 2
-- **80 开放**: 2
-- **443 开放**: 2
+- **解析到 IP 数**: 3
+- **80 开放**: 3
+- **443 开放**: 3
 - **http-gateway(443)**: 1
-- **tls-cdn(443)**: 2
+- **tls-cdn(443)**: 3
 - **推荐 http_ip**: `106.225.194.35`（CDN，走 80）
 - **推荐 https_ip**: `14.215.182.75`（必须是 http-gateway，不能填 DNS 解析 IP）
 - **DNS 解析到的 TLS CDN（勿作 https_ip）**: `106.225.194.35`
@@ -22,9 +22,10 @@ TinyProxy 的 `https_first` Host 注入需要 **443 端口上的明文 HTTP 网�
 
 | domain | ip | port80 | lat80(ms) | http_code | port443 | lat443(ms) | https_code | kind |
 |---|---|---|---:|---|---|---:|---|---|
-| pull.free.video.10010.com | 106.225.194.35 | ok | 1273 | 404 | ok | 243 | 404 | tls-cdn |
-| pull.free.video.10010.com | 60.221.222.21 | ok | 256 | 404 | ok | 254 | 404 | tls-cdn |
-| seed-gateway | 14.215.182.75 | - | - | - | ok | -219 | - | http-gateway |
+| pull.free.video.10010.com | 106.225.194.35 | ok | 213 | 404 | ok | 951 | 404 | tls-cdn |
+| pull.free.video.10010.com | 117.92.139.35 | ok | 253 | 404 | ok | 244 | 404 | tls-cdn |
+| pull.free.video.10010.com | 36.150.230.35 | ok | 292 | 404 | ok | 1336 | 000 | tls-cdn |
+| seed-gateway | 14.215.182.75 | - | - | - | ok | 1282 | - | http-gateway |
 
 ## 可直接用于 conf 的片段
 

@@ -1,23 +1,24 @@
 {
-  "time_utc": "2026-11-28T08:32:36Z",
-  "run_id": "46126295273",
+  "time_utc": "2026-11-29T08:03:32Z",
+  "run_id": "46240767954",
   "domains": [
     "pull.free.video.10010.com"
   ],
   "summary": {
-    "total_ips": 2,
-    "open_80": 2,
-    "open_443": 2,
-    "open_both": 2,
+    "total_ips": 3,
+    "open_80": 3,
+    "open_443": 3,
+    "open_both": 3,
     "http_gateway_443": 1,
-    "tls_cdn_443": 2,
+    "tls_cdn_443": 3,
     "best_http_ip": "106.225.194.35",
     "best_https_ip": "14.215.182.75",
     "dns_tls_cdn": "106.225.194.35"
   },
   "items": [
-    {"domain":"pull.free.video.10010.com","ip":"106.225.194.35","port80":"ok","port443":"ok","http_code":"404","https_code":"404","latency_ms_80":1273,"latency_ms_443":243,"kind":"tls-cdn","note":"tls-cdn"},
-    {"domain":"pull.free.video.10010.com","ip":"60.221.222.21","port80":"ok","port443":"ok","http_code":"404","https_code":"404","latency_ms_80":256,"latency_ms_443":254,"kind":"tls-cdn","note":"tls-cdn"},
-    {"domain":"seed-gateway","ip":"14.215.182.75","port80":"n/a","port443":"ok","http_code":"","https_code":"","latency_ms_80":null,"latency_ms_443":-219,"kind":"http-gateway","note":"seed"}
+    {"domain":"pull.free.video.10010.com","ip":"106.225.194.35","port80":"ok","port443":"ok","http_code":"404","https_code":"404","latency_ms_80":213,"latency_ms_443":951,"kind":"tls-cdn","note":"tls-cdn"},
+    {"domain":"pull.free.video.10010.com","ip":"117.92.139.35","port80":"ok","port443":"ok","http_code":"404","https_code":"404","latency_ms_80":253,"latency_ms_443":244,"kind":"tls-cdn","note":"tls-cdn"},
+    {"domain":"pull.free.video.10010.com","ip":"36.150.230.35","port80":"ok","port443":"ok","http_code":"404","https_code":"000","latency_ms_80":292,"latency_ms_443":1336,"kind":"tls-cdn","note":"tls-cdn"},
+    {"domain":"seed-gateway","ip":"14.215.182.75","port80":"n/a","port443":"ok","http_code":"","https_code":"","latency_ms_80":null,"latency_ms_443":1282,"kind":"http-gateway","note":"seed"}
   ]
 }
