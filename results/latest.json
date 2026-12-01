@@ -1,6 +1,6 @@
 {
-  "time_utc": "2026-11-30T09:11:52Z",
-  "run_id": "46388245556",
+  "time_utc": "2026-12-01T16:47:04Z",
+  "run_id": "46695330482",
   "domains": [
     "pull.free.video.10010.com"
   ],
@@ -9,15 +9,14 @@
     "open_80": 2,
     "open_443": 2,
     "open_both": 2,
-    "http_gateway_443": 1,
+    "http_gateway_443": 0,
     "tls_cdn_443": 2,
     "best_http_ip": "106.225.194.35",
-    "best_https_ip": "14.215.182.75",
+    "best_https_ip": "",
     "dns_tls_cdn": "106.225.194.35"
   },
   "items": [
-    {"domain":"pull.free.video.10010.com","ip":"106.225.194.35","port80":"ok","port443":"ok","http_code":"404","https_code":"404","latency_ms_80":283,"latency_ms_443":277,"kind":"tls-cdn","note":"tls-cdn"},
-    {"domain":"pull.free.video.10010.com","ip":"60.221.222.21","port80":"ok","port443":"ok","http_code":"404","https_code":"404","latency_ms_80":221,"latency_ms_443":219,"kind":"tls-cdn","note":"tls-cdn"},
-    {"domain":"seed-gateway","ip":"14.215.182.75","port80":"n/a","port443":"ok","http_code":"","https_code":"","latency_ms_80":null,"latency_ms_443":254,"kind":"http-gateway","note":"seed"}
+    {"domain":"pull.free.video.10010.com","ip":"106.225.194.35","port80":"ok","port443":"ok","http_code":"404","https_code":"404","latency_ms_80":663,"latency_ms_443":-205,"kind":"tls-cdn","note":"tls-cdn"},
+    {"domain":"pull.free.video.10010.com","ip":"36.150.230.35","port80":"ok","port443":"ok","http_code":"404","https_code":"404","latency_ms_80":211,"latency_ms_443":221,"kind":"tls-cdn","note":"tls-cdn"}
   ]
 }
