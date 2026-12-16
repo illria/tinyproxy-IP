@@ -1,7 +1,7 @@
 # tinyproxy-IP 解析探测报告
 
-- **UTC 时间**: 2026-12-15T19:54:18Z
-- **Run ID**: 49632845542
+- **UTC 时间**: 2026-12-16T11:57:57Z
+- **Run ID**: 49791101084
 - **域名**: `pull.free.video.10010.com`
 - **解析到 IP 数**: 2
 - **80 开放**: 2
@@ -22,9 +22,9 @@ TinyProxy 的 `https_first` Host 注入需要 **443 端口上的明文 HTTP 网�
 
 | domain | ip | port80 | lat80(ms) | http_code | port443 | lat443(ms) | https_code | kind |
 |---|---|---|---:|---|---|---:|---|---|
-| pull.free.video.10010.com | 106.225.194.35 | ok | 1040 | 404 | ok | -693 | 404 | tls-cdn |
-| pull.free.video.10010.com | 117.92.139.35 | ok | -300 | 404 | ok | 206 | 404 | tls-cdn |
-| seed-gateway | 14.215.182.75 | - | - | - | ok | 189 | - | http-gateway |
+| pull.free.video.10010.com | 106.225.194.35 | ok | 257 | 404 | ok | 553 | 404 | tls-cdn |
+| pull.free.video.10010.com | 36.150.230.35 | ok | 104 | 404 | ok | 224 | 404 | tls-cdn |
+| seed-gateway | 14.215.182.75 | - | - | - | ok | 254 | - | http-gateway |
 
 ## 可直接用于 conf 的片段
 
