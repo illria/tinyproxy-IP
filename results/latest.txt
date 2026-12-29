@@ -1,17 +1,18 @@
 tinyproxy-IP resolve report
-time_utc: 2026-12-28T07:33:01Z
-run_id: 52248720420
+time_utc: 2026-12-29T07:47:44Z
+run_id: 52475678647
 domains: pull.free.video.10010.com
-total_ips: 1
-open_80: 1
-open_443: 1
-open_both: 1
+total_ips: 2
+open_80: 2
+open_443: 2
+open_both: 2
 http_gateway_443: 1
-tls_cdn_443: 1
+tls_cdn_443: 2
 best_http_ip(80/cdn): 106.225.194.35
 best_https_ip(gateway): 14.215.182.75
 dns_tls_cdn(do_NOT_use_as_https_ip): 106.225.194.35
 
 details:
-  pull.free.video.10010.com\t106.225.194.35\t80=ok/594ms/http=404\t443=ok/-142ms/https=404\tkind=tls-cdn
-  seed-gateway\t14.215.182.75\t443=ok/251ms\tkind=http-gateway
+  pull.free.video.10010.com\t106.225.194.35\t80=ok/191ms/http=404\t443=ok/218ms/https=404\tkind=tls-cdn
+  pull.free.video.10010.com\t117.92.139.35\t80=ok/208ms/http=404\t443=ok/198ms/https=404\tkind=tls-cdn
+  seed-gateway\t14.215.182.75\t443=ok/184ms\tkind=http-gateway
